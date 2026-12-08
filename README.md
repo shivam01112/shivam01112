@@ -110,7 +110,7 @@
 ### 🚀 Recent public work
 
 <!--START_SECTION:activity-->
-_No recent public activity found._
+1. Created branch `main` in [`shivam01112/Bonwic`](https://github.com/shivam01112/Bonwic)
 <!--END_SECTION:activity-->
 
 <br />
