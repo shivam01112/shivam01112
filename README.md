@@ -110,7 +110,8 @@
 ### 🚀 Recent public work
 
 <!--START_SECTION:activity-->
-1. Created branch `main` in [`shivam01112/Bonwic`](https://github.com/shivam01112/Bonwic)
+1. Pushed updates to [`shivam01112/Bonwic`](https://github.com/shivam01112/Bonwic)
+2. Created branch `main` in [`shivam01112/Bonwic`](https://github.com/shivam01112/Bonwic)
 <!--END_SECTION:activity-->
 
 <br />
